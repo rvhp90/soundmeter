@@ -1,0 +1,22 @@
+
+{
+    "id": "./",
+    "name": "SoundMeter Pro",
+    "short_name": "SoundMeter",
+    "description": "Real-time sound level and frequency analyzer",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "any",
+    "background_color": "#0b1017",
+    "theme_color": "#10151d",
+    "lang": "en",
+    "icons": [
+        {
+            "src": "icon.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}

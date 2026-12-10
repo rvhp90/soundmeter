@@ -1,0 +1,229 @@
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: dark;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #0b1017;
+    color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+}
+
+.app {
+    max-width: 600px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    padding: 15px 0 25px;
+}
+
+header h1 {
+    font-size: 26px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #8b98a9;
+    font-size: 13px;
+}
+
+.meter {
+    background: #141c27;
+    border: 1px solid #293544;
+    border-radius: 22px;
+    padding: 25px 20px;
+}
+
+.gauge {
+    text-align: center;
+    padding: 20px 0 30px;
+}
+
+#decibel {
+    font-size: clamp(65px, 20vw, 100px);
+    font-weight: 700;
+    color: #39d98a;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+}
+
+#unit {
+    font-size: 24px;
+    color: #aab6c5;
+    margin-top: 5px;
+}
+
+#status {
+    font-size: 13px;
+    color: #8b98a9;
+    margin-top: 15px;
+}
+
+.level-track {
+    height: 14px;
+    border-radius: 10px;
+    background: #293544;
+    overflow: hidden;
+}
+
+#level-bar {
+    width: 0%;
+    height: 100%;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        #22c55e,
+        #eab308,
+        #f97316,
+        #ef4444
+    );
+    transition: width 0.1s linear;
+}
+
+.scale {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #8b98a9;
+    margin-top: 8px;
+}
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.stat {
+    background: #141c27;
+    border: 1px solid #293544;
+    border-radius: 15px;
+    padding: 16px 5px;
+    text-align: center;
+}
+
+.stat label {
+    display: block;
+    color: #8b98a9;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.stat strong {
+    font-size: 25px;
+    font-variant-numeric: tabular-nums;
+}
+
+.chart {
+    background: #141c27;
+    border: 1px solid #293544;
+    border-radius: 16px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.chart h2 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #aab6c5;
+    margin: 0 0 15px;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 130px;
+}
+
+.settings {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 15px;
+    background: #141c27;
+    border: 1px solid #293544;
+    border-radius: 16px;
+    padding: 18px;
+}
+
+.settings label {
+    font-size: 13px;
+    color: #aab6c5;
+}
+
+select,
+input {
+    width: 100%;
+    min-width: 0;
+    padding: 10px;
+    background: #202b39;
+    color: white;
+    border: 1px solid #354356;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#start {
+    grid-column: 1 / -1;
+    background: #22c55e;
+    color: #08150e;
+}
+
+#stop {
+    background: #dc2626;
+    color: white;
+}
+
+#reset {
+    background: #293544;
+    color: white;
+}
+
+button:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+footer {
+    text-align: center;
+    font-size: 11px;
+    color: #758397;
+    padding: 20px 0;
+}
+
+@media (max-width: 400px) {
+    body {
+        padding: 12px;
+    }
+
+    .stat strong {
+        font-size: 21px;
+    }
+}
